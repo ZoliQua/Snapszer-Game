@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-19
+
 ### Fixed
 - „Elég!” is a real call: with the points hidden it is open on every turn and looks the same at 66 (a wrong call gives the
   opponent 2 units); with „Pontok mutatása” on it is enabled only at 66.
@@ -15,6 +17,11 @@ All notable changes to this project are documented here. The format follows
 - German uses the Schnapsen terms: „Ich bin draußen!”, „Bummerl”, „Schneider”, „schwarz”; Schnapser is glossed as the Hungarian
   snapszer announcement.
 - The table scrolls into view again when a new deal starts on a phone.
+
+### Changed
+- Vendored kit (`src/arcade/`) updated: the registry knows the three new arcade games, Checkers (Dáma), Sudoku and Nonogram,
+  with their accent colours.
+- README (English, German, Hungarian): the Zoltan's Arcade family table lists all eighteen games.
 
 ## [1.0.0] - 2026-11-14
 

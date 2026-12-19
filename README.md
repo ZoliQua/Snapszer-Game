@@ -7,7 +7,7 @@ two players against **Gazsi**, or with three players against **Gazsi** and **Roz
 the full Hungarian rules: the turned-up trump under the talon, exchange and closing, 20 / 40 marriages, „Elég!”, snapszer and
 kontra. In the three-player game the caller plays alone against the other two. A match („rádli”) runs to 7 units, and a readable
 log records every card and announcement.
-It runs on its own **and** as one of the fifteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
+It runs on its own **and** as one of the eighteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
 Play it at [dulzoltan.hu/arcade/#/play/snapszer](https://dulzoltan.hu/arcade/#/play/snapszer).
 
 [![CI](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml)
@@ -58,6 +58,9 @@ format through the vendored [`src/arcade/`](./src/arcade) kit.
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Cards |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Cards |
 | 🂡 **Snapszer** (this repo) | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Cards |
+| ♟️ Checkers | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategy |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logic |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logic |
 
 ## ✨ Features
 

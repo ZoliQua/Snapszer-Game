@@ -7,7 +7,7 @@ Du spielst zu zweit gegen **Gazsi** oder zu dritt gegen **Gazsi** und **Rozi**, 
 den vollständigen ungarischen Regeln: der aufgedeckte Trumpf unter dem Talon, Tauschen und Zudrehen, 20 / 40, „Ich bin draußen!“
 (ungarisch „Elég!“), Schnapser und Kontra. Zu dritt spielt der Ansager allein gegen die beiden anderen. Eine Partie, das „Bummerl“ (ungarisch „rádli“), geht bis 7 Einheiten, und
 ein gut lesbares Protokoll hält jede Karte und jede Ansage fest.
-Es läuft eigenständig **und** als eines der fünfzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
+Es läuft eigenständig **und** als eines der achtzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
 Spiel es unter [dulzoltan.hu/arcade/#/play/snapszer](https://dulzoltan.hu/arcade/#/play/snapszer).
 
 [![CI](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml)
@@ -58,6 +58,9 @@ Speicherformat über das eingebundene [`src/arcade/`](./src/arcade)-Kit.
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Karten |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Karten |
 | 🂡 **Snapszer** (dieses Repo) | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Karten |
+| ♟️ Dame | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategie |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logik |
+| 🖼️ Nonogramm | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logik |
 
 ## ✨ Funktionen
 
