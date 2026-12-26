@@ -6,7 +6,7 @@ A **Snapszer** (hatvanhat, snapszli), a magyar verseny a 66 pontért, **React 18
 játszhatsz **Gazsi** ellen, vagy hárman **Gazsi** és **Rozi** ellen, magyar (Tell-) kártyával. A játék a teljes magyar szabályt
 követi: felfordított adu a talon alatt, csere és betakarás, 20 / 40, „Elég!”, snapszer és kontra. Hármasban a hívó egyedül játszik
 a másik kettő ellen. Egy rádli 7 egységig tart, és egy jól olvasható napló rögzít minden lapot és bemondást.
-Önállóan **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyikeként is fut.
+Önállóan **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonegy játékának egyikeként is fut.
 Itt játszhatsz vele: [dulzoltan.hu/arcade/#/play/snapszer](https://dulzoltan.hu/arcade/#/play/snapszer).
 
 [![CI](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml)
@@ -60,6 +60,9 @@ használja a beemelt [`src/arcade/`](./src/arcade) készleten keresztül.
 | ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
 | 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logika |
 | 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logika |
+| 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Stratégia |
+| 🀫 Mahjong pasziánsz | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Logikai |
+| 🔤 Szókitaláló | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Szójáték |
 
 ## ✨ Funkciók
 
