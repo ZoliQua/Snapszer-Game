@@ -7,7 +7,7 @@ two players against **Gazsi**, or with three players against **Gazsi** and **Roz
 the full Hungarian rules: the turned-up trump under the talon, exchange and closing, 20 / 40 marriages, „Elég!”, snapszer and
 kontra. In the three-player game the caller plays alone against the other two. A match („rádli”) runs to 7 units, and a readable
 log records every card and announcement.
-It runs on its own **and** as one of the twenty-one games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
+It runs on its own **and** as one of the twenty-four games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
 Play it at [dulzoltan.hu/arcade/#/play/snapszer](https://dulzoltan.hu/arcade/#/play/snapszer).
 
 [![CI](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Snapszer-Game/actions/workflows/ci.yml)
@@ -64,6 +64,9 @@ format through the vendored [`src/arcade/`](./src/arcade) kit.
 | 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Strategy |
 | 🀫 Mahjong Solitaire | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Puzzle |
 | 🔤 Word Guess | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Word |
+| ⭕ Mill | [Mill-Game](https://github.com/ZoliQua/Mill-Game) | Strategy |
+| 🎲 Dice Poker | [Dice-Poker-Game](https://github.com/ZoliQua/Dice-Poker-Game) | Dice |
+| 🚀 Missile Defence | [Missile-Defense-Game](https://github.com/ZoliQua/Missile-Defense-Game) | Shooter |
 
 ## ✨ Features
 
